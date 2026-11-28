@@ -1,0 +1,13 @@
+title: WatchDog Health
+description: Beautiful charts, actionable insights, and smart alerts for your Heart Rate Variability—right on your Apple Watch and iPhone.
+theme: minima
+lang: en
+url: "https://psoholt.github.io"
+baseurl: "/watchdog-health-site"
+header_pages:
+  - privacy/index.md
+  - terms/index.md
+  - support/index.md
+exclude:
+  - appstore
+  - plans
