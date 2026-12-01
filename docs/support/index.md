@@ -1,10 +1,8 @@
 ---
-layout: default
+layout: page
 title: Support
 permalink: /support/
 ---
-
-{% include site-nav.html %}
 
 # Support
 

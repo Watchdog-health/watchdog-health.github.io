@@ -1,10 +1,8 @@
 ---
-layout: default
+layout: page
 title: Privacy Policy
 permalink: /privacy/
 ---
-
-{% include site-nav.html %}
 
 # Privacy Policy for WatchDog Health
 

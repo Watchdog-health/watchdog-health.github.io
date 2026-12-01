@@ -1,10 +1,8 @@
 ---
-layout: default
+layout: page
 title: Terms
 permalink: /terms/
 ---
-
-{% include site-nav.html %}
 
 # Terms & Conditions for WatchDog Health
 
