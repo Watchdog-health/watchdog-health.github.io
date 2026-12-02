@@ -227,7 +227,7 @@ These Terms, together with the [Privacy Policy]({{ '/privacy/' | relative_url }}
 
 For questions about these Terms:
 
-Email: `REPLACE_WITH_SUPPORT_EMAIL`
+Email: [contact@watchdoghealth.simplelogin.com](mailto:contact@watchdoghealth.simplelogin.com)
 
 Please note: This app is maintained by a solo developer. Responses may be delayed or unavailable.
 

@@ -10,11 +10,9 @@ WatchDog Health is a free heart rate variability app for Apple Watch and iPhone.
 
 For questions about the app, this website, or the privacy policy:
 
-**Email:** REPLACE_WITH_SUPPORT_EMAIL
+**Email:** [contact@watchdoghealth.simplelogin.com](mailto:contact@watchdoghealth.simplelogin.com)
 
 Please note: This app is maintained by a solo developer. Response times may vary.
-
-`REPLACE_WITH_SUPPORT_EMAIL` is a placeholder. It is not a working mailbox yet.
 
 [Download on the App Store](https://apps.apple.com/app/watchdog-health/id6756896032)
 

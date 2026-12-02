@@ -105,7 +105,7 @@ WatchDog Health does not integrate with any third-party services, analytics plat
 
 If you have questions or concerns about this Privacy Policy:
 
-Email: `REPLACE_WITH_SUPPORT_EMAIL`
+Email: [contact@watchdoghealth.simplelogin.com](mailto:contact@watchdoghealth.simplelogin.com)
 
 Please note: This app is maintained by a solo developer. Response times may vary.
 
